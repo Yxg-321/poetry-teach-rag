@@ -1,0 +1,13 @@
+# 本地密钥与个人配置
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 编辑器 / 工作区数据
+.workbuddy/
+.DS_Store
